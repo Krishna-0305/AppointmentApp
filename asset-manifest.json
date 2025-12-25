@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/AppointmentApp/static/css/main.45322272.css",
+    "main.js": "/AppointmentApp/static/js/main.df07a807.js",
+    "static/js/453.f499af33.chunk.js": "/AppointmentApp/static/js/453.f499af33.chunk.js",
+    "index.html": "/AppointmentApp/index.html",
+    "main.45322272.css.map": "/AppointmentApp/static/css/main.45322272.css.map",
+    "main.df07a807.js.map": "/AppointmentApp/static/js/main.df07a807.js.map",
+    "453.f499af33.chunk.js.map": "/AppointmentApp/static/js/453.f499af33.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.45322272.css",
+    "static/js/main.df07a807.js"
+  ]
+}
