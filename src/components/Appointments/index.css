@@ -1,0 +1,83 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: linear-gradient(to top, #9796f0, #fbc7d4);
+}
+.container {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 800px;
+  padding: 10px 30px 10px 30px;
+}
+.upper-section {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #171f46;
+}
+img {
+  padding: 10px;
+  width: 400px;
+}
+label {
+  color: grey;
+  font-size: 12px;
+}
+input {
+  padding: 10px;
+  border: 1px solid grey;
+  margin-bottom: 5px;
+  outline: none;
+}
+.add-button {
+  background-color: #8b5cf6;
+  color: #fff;
+  align-self: flex-start;
+  border-radius: 10px;
+  padding: 7px;
+  border: none;
+  cursor: pointer;
+  margin-top: 5px;
+  width: 60px;
+}
+.input-fields {
+  display: flex;
+  flex-direction: column;
+}
+.appointments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+}
+.appointments-header h1 {
+  font-size: 17px;
+}
+.showall {
+  background-color: #9796f0;
+  color: #fff;
+  border-radius: 20px;
+  padding: 10px;
+  border: 1px solid #9897f0;
+  cursor: pointer;
+}
+.starred {
+  background-color: transparent;
+  border-radius: 20px;
+  padding: 10px;
+  border: 1px solid #9897f0;
+  color: #9796f0;
+  cursor: pointer;
+}
+.showall:hover {
+  background-color: #9796f0;
+  color: #fff;
+}
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
